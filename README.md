@@ -12,6 +12,7 @@ Small, fun, shareable web toys. No monetization. No sign-ups. Just cool shit you
 |-----|-------------|--------|
 | 🐉 **Dragon Radar** | Gather all 7 Dragon Balls. Summon Shenron. Make a wish. AI grants it. | 🌀 Coming Soon |
 | 👁️ **Sharingan Evolution** | Pick any Uchiha. Watch their Sharingan evolve through every stage. | 🌀 Coming Soon |
+| 🌀 **Beyblade Arena** | Customize your blade. Launch it. Battle. Let it rip. | 🌀 Coming Soon |
 
 ---
 
